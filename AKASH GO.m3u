@@ -1,22 +1,22 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="Jamuna TV" group-title="ENTERTAINMENT",EKATTOR TV
+#EXTINF:-1 tvg-name="EKATTOR TV" group-title="ENTERTAINMENT",EKATTOR TV
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
 
-#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",BTV
+#EXTINF:-1 tvg-name="BTV" group-title="ENTERTAINMENT",BTV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 
-#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",SATV
+#EXTINF:-1 tvg-name="SATV" group-title="ENTERTAINMENT",SATV
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
 
-#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",MAASRANGA
+#EXTINF:-1 tvg-name="MAASRANGA" group-title="ENTERTAINMENT",MAASRANGA
 https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8
 
-#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",CHANNEL I HD
+#EXTINF:-1 tvg-name="CHANNEL I HD" group-title="ENTERTAINMENT",CHANNEL I HD
 https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
 
-#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",DEEPTO HD
+#EXTINF:-1 tvg-name="DEEPTO HD" group-title="ENTERTAINMENT",DEEPTO HD
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
 
-#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",CHANNEL 9 HD
+#EXTINF:-1 tvg-name="CHANNEL 9 HD" group-title="ENTERTAINMENT",CHANNEL 9 HD
 https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
