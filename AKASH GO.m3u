@@ -1,63 +1,22 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
+
+#EXTINF:-1 tvg-name="Jamuna TV" group-title="ENTERTAINMENT",EKATTOR TV
 https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
+
+#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",BTV
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
+
+#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",SATV
 https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
+
+#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",MAASRANGA
 https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
+
+#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",CHANNEL I HD
 https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
+
+#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",DEEPTO HD
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
+
+#EXTINF:-1 tvg-name="Jamuna TV Backup" group-title="ENTERTAINMENT",CHANNEL 9 HD
 https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_8/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_9/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_10/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_11/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_12/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_13/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_14/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_15/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_16/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_17/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_18/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_19/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_20/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_21/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_22/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_23/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_24/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_25/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_26/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_27/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_28/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_29/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_30/master.m3u8
-#EXTINF:-1 tvg-logo="null" group-title="Unknown", index.m3u8
-https://nkafmbewiff.gpcdn.net/tile_31/master.m3u8
